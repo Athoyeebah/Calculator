@@ -1,1 +1,22 @@
-//Calculator project
+function add(a, b) {
+  return a + b;
+}
+
+function substract(a, b) {
+  return a - b;
+}
+
+function multiply(a, b) {
+  return a * b;
+}
+
+function divide(a, b) {
+  if (b === 0) {
+    return "cannot divide by zero";
+  }
+  return a / b;
+}
+console.log("Addition: " + add(10, 5));
+console.log("substraction: " + substract(10, 5));
+console.log("multiplication: " + multiply(10, 5));
+console.log("division: " + divide(10, 5));
